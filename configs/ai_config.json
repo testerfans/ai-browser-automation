@@ -1,0 +1,29 @@
+{
+  "llm_providers": {
+    "qwen": {
+      "api_key": "sk-3aee3180e9b242119ca7e0fbbe1055f5",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model": "qwen-plus",
+      "priority": 1,
+      "enabled": true
+    },
+    "deepseek": {
+      "api_key": "sk-2a0f08eb9ee34f02bc50822df6696ca8",
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "priority": 2,
+      "enabled": true
+    },
+    "openai": {
+      "api_key": "sk-proj-unnjBeSXaJ_QdO7xutpniWK4R8hxnNbFcb8LVONkaeuYD0WD5yTF9fqK9zVbU9f42qZxtijkLT3BlbkFJx0we_dK8nrjy37EQn1YSV8ni5_n-WFQ4eDlQjEIMRHPd0cniPMaL06yS7m07Dxn96UtmXRlUkA",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-3.5-turbo",
+      "priority": 3,
+      "enabled": true
+    }
+  },
+  "default_provider": "qwen",
+  "timeout": 30,
+  "max_retries": 3
+}
+

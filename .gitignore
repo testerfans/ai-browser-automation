@@ -1,84 +1,57 @@
-# Cache files
-.DS_Store
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-.mypy_cache/
-.ruff_cache/
-.pytest_cache/
-.ipynb_checkpoints
-~/
+*.so
+.Python
 
-# Virtual Environments
-.venv*
+# Virtual Environment
+.venv/
 venv/
+ENV/
+env/
 
-# IDEs
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
 
-# Build files
-dist/
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 
-# Data files
-*.gif
-*.txt
-*.pdf
-*.csv
-*.json
-*.jsonl
+# Reports and logs
+reports/
 *.log
-*.bak
 
-# Secrets and sensitive files
-secrets.env
-.env
-browser_cookies.json
-cookies.json
-gcp-login.json
-saved_trajectories/
-old_tests/
-AgentHistory.json
-AgentHistoryList.json
-private_example.py
-private_example
-CLAUDE.local.md
+# Archives
+*.zip
+*.tar.gz
+*.rar
 
-uv.lock
-temp
-tmp
+# Excel temporary files
+~$*.xlsx
+~$*.xls
 
-# Google API credentials
-credentials.json
-token.json
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
 
-!docs/docs.json
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
 
-
-temp-profile-*
-
-screenshot.png
-
-# *.md
-
-all_github_issues_progress.md
-all_github_issues.md
-
-todo-input-token.md
-
-TOOL_CHANGES_SUMMARY.md
-
-
-claude-code-todo
-result_judge.md
-result.md
-result2.md
-result3.md
-Brainstorm.md
-example.ipynb
-*SUMMARY.md
-todo.md
-product_extraction.ipynb
-product_extraction.py
-*report.md
-plot.py

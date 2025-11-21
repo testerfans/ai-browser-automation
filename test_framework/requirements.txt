@@ -1,0 +1,16 @@
+# UI 自动化测试框架依赖
+
+# 核心依赖
+playwright>=1.40.0  # 浏览器自动化
+openai>=1.0.0  # LLM API 调用（支持 OpenAI/Qwen/DeepSeek）
+httpx>=0.25.0  # HTTP 客户端
+pydantic>=2.0.0  # 数据验证
+
+# 数据处理
+pandas>=2.0.0  # Excel 解析
+openpyxl>=3.0.0  # Excel 文件支持
+
+# 可选依赖（开发）
+pytest>=7.0.0  # 测试框架
+pytest-asyncio>=0.21.0  # 异步测试支持
+
