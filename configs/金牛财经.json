@@ -1,0 +1,30 @@
+{
+  "URL": "https://rpdt-app.taurusfineco.com/liveCreator/login",
+  "并发数": 1,
+  "测试系统": {
+    "系统名称": "金牛财经"
+  },
+  "浏览器配置": {
+    "窗口大小": {
+      "width": 1440,
+      "height": 900
+    },
+    "无头模式": false
+  },
+  "全局配置": {
+    "元素高亮": true,
+    "执行截图": true,
+    "启用trace": true,
+    "trace_console分析": true,
+    "trace_网络分析": true,
+    "记录DOM": true
+  },
+  "测试用例执行": {
+    "测试文件": [
+      "金牛财经测试用例.xlsx"
+    ],
+    "优先级": "",
+    "测试类型": "",
+    "重试次数": 1
+  }
+}
